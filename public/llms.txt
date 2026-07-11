@@ -1,0 +1,89 @@
+# Indus Gulf Advisory — Generative Engine Optimization Map
+
+> A specialized platform focused on geopolitical risk intelligence in the India-Gulf region. The site covers strategic threats, diplomatic tensions, trade disruptions, and security dynamics across key Gulf states and their relationship with India. It aims to deliver authoritative, data-driven analysis for decision-makers navigating complex regional landscapes.
+
+---
+
+## Pages
+
+### Home
+https://indus-gulf-advisory-75a4b809.zappy5.app
+Navigate strategic threats, diplomatic shifts, and trade disruptions in the India‑Gulf corridor. Get data‑driven geopolitical risk analysis for smarter decisions. Explore our insights now.
+
+### Services
+https://indus-gulf-advisory-75a4b809.zappy5.app/services
+Custom geopolitical risk consulting for India‑Gulf trade, security, and diplomacy. From scenario planning to threat assessments, we equip leaders with actionable intelligence. See our solutions.
+
+### About
+https://indus-gulf-advisory-75a4b809.zappy5.app/about
+Discover the expertise behind Indus Gulf Advisory. Our team delivers authoritative geopolitical risk analysis rooted in deep regional insight and rigorous data methodology. Learn our story.
+
+### Insights
+https://indus-gulf-advisory-75a4b809.zappy5.app/insights
+Sharp, timely geopolitical risk analysis covering India‑Gulf diplomatic tensions, security dynamics, and market threats. Stay ahead with our latest reports and expert commentary. Dive deeper.
+
+### Contact
+https://indus-gulf-advisory-75a4b809.zappy5.app/contact
+Connect with our geopolitical risk analysts to discuss your challenges in the India‑Gulf region. Let&#39;s build a custom intelligence approach for your organization. Reach out today.
+
+### Products
+https://indus-gulf-advisory-75a4b809.zappy5.app/products
+Our Products - Indus Gulf Advisory
+
+### Product Detail
+https://indus-gulf-advisory-75a4b809.zappy5.app/product/:slug
+Product Details - Indus Gulf Advisory
+
+### Category
+https://indus-gulf-advisory-75a4b809.zappy5.app/category/:slug
+Products - Indus Gulf Advisory
+
+### Thank You - Indus Gulf Advisory
+https://indus-gulf-advisory-75a4b809.zappy5.app/thank-you
+Thank you for contacting Indus Gulf Advisory. A geopolitical risk analyst will review your inquiry and respond shortly.
+
+## Legal & Policy
+
+### Privacy Policy
+https://indus-gulf-advisory-75a4b809.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://indus-gulf-advisory-75a4b809.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://indus-gulf-advisory-75a4b809.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Indus Gulf Advisory
+A specialized platform focused on geopolitical risk intelligence in the India-Gulf region. The site covers strategic threats, diplomatic tensions, trade disruptions, and security dynamics across key Gulf states and their relationship with India. It aims to deliver authoritative, data-driven analysis for decision-makers navigating complex regional landscapes.
+
+## Target Audience
+- businesses, investors, and policymakers interested in the India-Gulf region
+- India-Gulf Investors
+- Regional Policymakers
+- Multinational Corporations
+
+## Industry
+Geopolitical Risk Consulting
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://indus-gulf-advisory-75a4b809.zappy5.app/sitemap.xml
+- Robots: https://indus-gulf-advisory-75a4b809.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://indus-gulf-advisory-75a4b809.zappy5.app/llms-full.txt
+- Products (JSON): https://indus-gulf-advisory-75a4b809.zappy5.app/products.json
+- Products (Google Merchant RSS): https://indus-gulf-advisory-75a4b809.zappy5.app/product-feed.xml
